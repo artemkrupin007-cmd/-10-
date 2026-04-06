@@ -1,0 +1,309 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Задания | ЕГЭ Информатика</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header class="header">
+        <div class="container">
+            <div class="header-content">
+                <div class="logo">
+                    <span class="logo-icon">💻</span>
+                    <span class="logo-text">ЕГЭ Информатика</span>
+                </div>
+                <nav class="nav">
+                    <a href="index.html" class="nav-link">Главная</a>
+                    <a href="tasks.html" class="nav-link active">Задания</a>
+                    <a href="theory.html" class="nav-link">Теория</a>
+                    <a href="tests.html" class="nav-link">Тесты</a>
+                    <a href="tips.html" class="nav-link">Чек-листы</a>
+                </nav>
+                <button class="burger" id="burgerBtn">
+                    <span></span><span></span><span></span>
+                </button>
+            </div>
+            <div class="mobile-menu" id="mobileMenu">
+                <a href="index.html" class="mobile-link">Главная</a>
+                <a href="tasks.html" class="mobile-link active">Задания</a>
+                <a href="theory.html" class="mobile-link">Теория</a>
+                <a href="tests.html" class="mobile-link">Тесты</a>
+                <a href="tips.html" class="mobile-link">Чек-листы</a>
+            </div>
+        </div>
+    </header>
+
+    <main class="main">
+        <div class="container">
+            <section class="hero">
+                <h1>📖 Практические задания</h1>
+                <p>Выберите тему или решайте подряд. Введите ответ и нажмите «Проверить».</p>
+            </section>
+
+            <!-- ТЕМА 1: СИСТЕМЫ СЧИСЛЕНИЯ -->
+            <div class="theme-section" id="task1">
+                <div class="theme-header">
+                    <h2>🔢 Тема 1: Системы счисления</h2>
+                    <a href="index.html" class="theme-back">← Вернуться на главную</a>
+                </div>
+
+                <div class="task-block">
+                    <div class="task-header"><span class="task-badge">Задание 1.1</span></div>
+                    <div class="task-content">
+                        <p class="task-text">Значение арифметического выражения 4<sup>644</sup> + 4<sup>322</sup> + 16<sup>35</sup> − 64<sup>3</sup> записали в 4-ричной системе счисления. Сколько цифр «3» содержится в этой записи?</p>
+                        <div class="answer-area">
+                            <input type="number" id="ans1_1" class="answer-input" placeholder="Введите число">
+                            <button class="check-btn" onclick="checkAnswer('ans1_1', 'res1_1', 61)">Проверить</button>
+                        </div>
+                        <div id="res1_1" class="result-area"></div>
+                    </div>
+                </div>
+
+                <div class="task-block">
+                    <div class="task-header"><span class="task-badge">Задание 1.2</span></div>
+                    <div class="task-content">
+                        <p class="task-text">Значение арифметического выражения 5·729<sup>2014</sup> + 3·243<sup>1413</sup> − 7·81<sup>169</sup> − 2·9<sup>107</sup> + 3017 записали в системе счисления с основанием 27. Определите сумму чётных цифр с числовым значением, не превышающим 25, в записи этого числа.</p>
+                        <div class="answer-area">
+                            <input type="number" id="ans1_2" class="answer-input" placeholder="Введите число">
+                            <button class="check-btn" onclick="checkAnswer('ans1_2', 'res1_2', 41960)">Проверить</button>
+                        </div>
+                        <div id="res1_2" class="result-area"></div>
+                    </div>
+                </div>
+
+                <div class="task-block">
+                    <div class="task-header"><span class="task-badge">Задание 1.3</span></div>
+                    <div class="task-content">
+                        <p class="task-text">Решите уравнение: 1011<sub>2</sub> + 35<sub>8</sub> + x<sub>10</sub> = 110101<sub>2</sub>. Ответ дайте в десятичной системе счисления.</p>
+                        <div class="answer-area">
+                            <input type="number" id="ans1_3" class="answer-input" placeholder="Введите число">
+                            <button class="check-btn" onclick="checkAnswer('ans1_3', 'res1_3', 26)">Проверить</button>
+                        </div>
+                        <div id="res1_3" class="result-area"></div>
+                    </div>
+                </div>
+
+                <div class="task-block">
+                    <div class="task-header"><span class="task-badge">Задание 1.4</span></div>
+                    <div class="task-content">
+                        <p class="task-text">Сколько единиц в двоичной записи числа <strong>255</strong>?</p>
+                        <div class="answer-area">
+                            <input type="number" id="ans1_4" class="answer-input" placeholder="Введите число">
+                            <button class="check-btn" onclick="checkAnswer('ans1_4', 'res1_4', 8)">Проверить</button>
+                        </div>
+                        <div id="res1_4" class="result-area"></div>
+                    </div>
+                </div>
+
+                <div class="task-block">
+                    <div class="task-header"><span class="task-badge">Задание 1.5</span></div>
+                    <div class="task-content">
+                        <p class="task-text">Сколько единиц в двоичной записи числа <strong>127</strong>?</p>
+                        <div class="answer-area">
+                            <input type="number" id="ans1_5" class="answer-input" placeholder="Введите число">
+                            <button class="check-btn" onclick="checkAnswer('ans1_5', 'res1_5', 7)">Проверить</button>
+                        </div>
+                        <div id="res1_5" class="result-area"></div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- ТЕМА 2: ЛОГИКА -->
+            <div class="theme-section" id="task2">
+                <div class="theme-header">
+                    <h2>🧠 Тема 2: Логика</h2>
+                    <a href="index.html" class="theme-back">← Вернуться на главную</a>
+                </div>
+
+                <div class="task-block">
+                    <div class="task-header"><span class="task-badge">Задание 2.1</span></div>
+                    <div class="task-content">
+                        <p class="task-text">Сколько существует целых значений x, при которых выражение (x ≥ 12) ∨ (x² ≤ 225) ∨ (x³ > 500) истинно?</p>
+                        <div class="answer-area">
+                            <input type="number" id="ans2_1" class="answer-input" placeholder="Введите число">
+                            <button class="check-btn" onclick="checkAnswer('ans2_1', 'res2_1', 15)">Проверить</button>
+                        </div>
+                        <div id="res2_1" class="result-area"></div>
+                    </div>
+                </div>
+
+                <div class="task-block">
+                    <div class="task-header"><span class="task-badge">Задание 2.2</span></div>
+                    <div class="task-content">
+                        <p class="task-text">Логическая функция F задаётся выражением (x ∧ ¬y) ∨ (y ≡ z) ∨ ¬w. Сколько строк в таблице истинности функции F, в которых значение равно 0?</p>
+                        <div class="answer-area">
+                            <input type="number" id="ans2_2" class="answer-input" placeholder="Введите число">
+                            <button class="check-btn" onclick="checkAnswer('ans2_2', 'res2_2', 5)">Проверить</button>
+                        </div>
+                        <div id="res2_2" class="result-area"></div>
+                    </div>
+                </div>
+
+                <div class="task-block">
+                    <div class="task-header"><span class="task-badge">Задание 2.3</span></div>
+                    <div class="task-content">
+                        <p class="task-text">Для какого наименьшего целого неотрицательного числа A выражение (x ≥ 27) ∨ (2x < A) ∨ (x² > 100) тождественно истинно при любом целом x?</p>
+                        <div class="answer-area">
+                            <input type="number" id="ans2_3" class="answer-input" placeholder="Введите число">
+                            <button class="check-btn" onclick="checkAnswer('ans2_3', 'res2_3', 53)">Проверить</button>
+                        </div>
+                        <div id="res2_3" class="result-area"></div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- ТЕМА 3: ПРОГРАММИРОВАНИЕ -->
+            <div class="theme-section" id="task3">
+                <div class="theme-header">
+                    <h2>🐍 Тема 3: Программирование (Python)</h2>
+                    <a href="index.html" class="theme-back">← Вернуться на главную</a>
+                </div>
+
+                <div class="task-block">
+                    <div class="task-header"><span class="task-badge">Задание 3.1</span></div>
+                    <div class="task-content">
+                        <p class="task-text">Ниже записана программа. Сколько натуральных значений k на входе приведёт к тому, что программа выведет тот же ответ, что и при k = 64?</p>
+                        <pre style="background:#1E2A5E; color:#E2E8F0; padding:12px; border-radius:12px; overflow-x:auto; font-family:monospace; margin:12px 0;">
+k = int(input())
+count = 0
+while k > 0:
+    if k % 8 == 0:
+        count += 1
+    k //= 8
+print(count)</pre>
+                        <div class="answer-area">
+                            <input type="number" id="ans3_1" class="answer-input" placeholder="Введите число">
+                            <button class="check-btn" onclick="checkAnswer('ans3_1', 'res3_1', 3)">Проверить</button>
+                        </div>
+                        <div id="res3_1" class="result-area"></div>
+                    </div>
+                </div>
+
+                <div class="task-block">
+                    <div class="task-header"><span class="task-badge">Задание 3.2</span></div>
+                    <div class="task-content">
+                        <p class="task-text">Алгоритм вычисления функции F(n) задан соотношениями:</p>
+                        <pre style="background:#1E2A5E; color:#E2E8F0; padding:12px; border-radius:12px; overflow-x:auto; font-family:monospace; margin:12px 0;">
+F(1) = 1
+F(n) = F(n-1) * (2n - 1), при n > 1</pre>
+                        <p class="task-text">Чему равно значение выражения F(7) / F(4)?</p>
+                        <div class="answer-area">
+                            <input type="number" id="ans3_2" class="answer-input" placeholder="Введите число">
+                            <button class="check-btn" onclick="checkAnswer('ans3_2', 'res3_2', 1155)">Проверить</button>
+                        </div>
+                        <div id="res3_2" class="result-area"></div>
+                    </div>
+                </div>
+
+                <div class="task-block">
+                    <div class="task-header"><span class="task-badge">Задание 3.3</span></div>
+                    <div class="task-content">
+                        <p class="task-text">Ниже записана программа. Определите наименьшее целое a, при котором после выполнения программы будет напечатано 4.</p>
+                        <pre style="background:#1E2A5E; color:#E2E8F0; padding:12px; border-radius:12px; overflow-x:auto; font-family:monospace; margin:12px 0;">
+a = int(input())
+count = 0
+for i in range(1, 1000):
+    if i % a == 0 or i % 15 == 0:
+        count += 1
+print(count)</pre>
+                        <div class="answer-area">
+                            <input type="number" id="ans3_3" class="answer-input" placeholder="Введите число">
+                            <button class="check-btn" onclick="checkAnswer('ans3_3', 'res3_3', 224)">Проверить</button>
+                        </div>
+                        <div id="res3_3" class="result-area"></div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- ТЕМА 4: КОДИРОВАНИЕ ИНФОРМАЦИИ -->
+            <div class="theme-section" id="task4">
+                <div class="theme-header">
+                    <h2>📊 Тема 4: Кодирование информации</h2>
+                    <a href="index.html" class="theme-back">← Вернуться на главную</a>
+                </div>
+
+                <div class="task-block">
+                    <div class="task-header"><span class="task-badge">Задание 4.1</span></div>
+                    <div class="task-content">
+                        <p class="task-text">Для передачи данных используется 64-символьный алфавит. Скорость передачи данных — 12 Кбайт/с. Сколько секунд потребуется для передачи сообщения длиной 24576 символов?</p>
+                        <div class="answer-area">
+                            <input type="number" id="ans4_1" class="answer-input" placeholder="Введите число">
+                            <button class="check-btn" onclick="checkAnswer('ans4_1', 'res4_1', 4)">Проверить</button>
+                        </div>
+                        <div id="res4_1" class="result-area"></div>
+                    </div>
+                </div>
+
+                <div class="task-block">
+                    <div class="task-header"><span class="task-badge">Задание 4.2</span></div>
+                    <div class="task-content">
+                        <p class="task-text">При регистрации в системе каждый пользователь получает пароль из 11 символов, содержащий только буквы A, B, C, D, E, F (заглавные). Каждый пароль кодируется одинаковым минимальным целым количеством байт. Для 30 пользователей потребовалось 300 байт. Сколько байт выделено на одного пользователя?</p>
+                        <div class="answer-area">
+                            <input type="number" id="ans4_2" class="answer-input" placeholder="Введите число">
+                            <button class="check-btn" onclick="checkAnswer('ans4_2', 'res4_2', 10)">Проверить</button>
+                        </div>
+                        <div id="res4_2" class="result-area"></div>
+                    </div>
+                </div>
+
+                <div class="task-block">
+                    <div class="task-header"><span class="task-badge">Задание 4.3</span></div>
+                    <div class="task-content">
+                        <p class="task-text">Автоматическое устройство осуществило перекодировку сообщения длиной 24 символов из 8-битной кодировки Windows-1251 в 16-битную кодировку Unicode. На сколько бит увеличился информационный объём сообщения?</p>
+                        <div class="answer-area">
+                            <input type="number" id="ans4_3" class="answer-input" placeholder="Введите число">
+                            <button class="check-btn" onclick="checkAnswer('ans4_3', 'res4_3', 192)">Проверить</button>
+                        </div>
+                        <div id="res4_3" class="result-area"></div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <footer class="footer">
+        <div class="container">
+            <p>© 2026 Подготовка к ЕГЭ по информатике | Проект ученика 10 класса</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+    <script>
+        function checkAnswer(inputId, resultId, correct) {
+            let userAnswer = document.getElementById(inputId).value.trim();
+            let resultDiv = document.getElementById(resultId);
+            if (userAnswer === "") {
+                resultDiv.innerHTML = "❌ Введите ответ!";
+                resultDiv.className = "result-area error";
+                return;
+            }
+            let numAnswer = Number(userAnswer);
+            if (numAnswer === correct) {
+                resultDiv.innerHTML = "✅ Правильно! Ответ: " + correct;
+                resultDiv.className = "result-area correct";
+            } else {
+                resultDiv.innerHTML = "❌ Неправильно. Правильный ответ: " + correct;
+                resultDiv.className = "result-area incorrect";
+            }
+        }
+        
+        window.addEventListener('load', function() {
+            if (window.location.hash) {
+                const targetId = window.location.hash.substring(1);
+                const targetElement = document.getElementById(targetId);
+                if (targetElement) {
+                    setTimeout(function() {
+                        targetElement.scrollIntoView({
+                            behavior: 'smooth',
+                            block: 'start'
+                        });
+                    }, 150);
+                }
+            }
+        });
+    </script>
+</body>
+</html>

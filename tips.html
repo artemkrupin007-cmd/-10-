@@ -1,0 +1,303 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Чек-листы | ЕГЭ Информатика</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- ШАПКА С МЕНЮ -->
+    <header class="header">
+        <div class="container">
+            <div class="header-content">
+                <div class="logo">
+                    <span class="logo-icon">💻</span>
+                    <span class="logo-text">ЕГЭ Информатика</span>
+                </div>
+                
+                <nav class="nav">
+    <a href="index.html" class="nav-link">Главная</a>
+    <a href="tasks.html" class="nav-link">Задания</a>
+    <a href="theory.html" class="nav-link">Теория</a>   <!-- ЭТО ДОБАВИТЬ -->
+    <a href="tests.html" class="nav-link">Тесты</a>
+    <a href="tips.html" class="nav-link">Чек-листы</a>
+</nav>
+                
+                <button class="burger" id="burgerBtn">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </button>
+            </div>
+            
+            <div class="mobile-menu" id="mobileMenu">
+    <a href="index.html" class="mobile-link">Главная</a>
+    <a href="tasks.html" class="mobile-link">Задания</a>
+    <a href="theory.html" class="mobile-link">Теория</a>   <!-- ЭТО ДОБАВИТЬ -->
+    <a href="tests.html" class="mobile-link">Тесты</a>
+    <a href="tips.html" class="mobile-link">Чек-листы</a>
+</div>
+        </div>
+    </header>
+
+    <!-- ОСНОВНОЙ КОНТЕНТ -->
+    <main class="main">
+        <div class="container">
+            
+            <!-- Заголовок страницы -->
+            <section class="hero">
+                <h1>✅ Чек-листы подготовки к ЕГЭ</h1>
+                <p>Отмечай выполненные задачи. Прогресс сохраняется автоматически!</p>
+            </section>
+
+            <!-- НЕДЕЛЯ 1: Системы счисления -->
+            <div class="week-section">
+                <div class="week-header">
+                    <div>
+                        <h2 class="week-title">📅 Неделя 1: Основы и системы счисления</h2>
+                        <a href="tasks.html#task1" class="week-link">→ Перейти к заданиям по теме</a>
+                    </div>
+                    <div class="week-progress" id="week1Progress">0%</div>
+                </div>
+                <div class="checklist" id="week1">
+                    <label class="checklist-item">
+                        <input type="checkbox" data-week="1" data-task="0">
+                        <span>Повторить перевод чисел из 2-ой в 10-ую систему</span>
+                    </label>
+                    <label class="checklist-item">
+                        <input type="checkbox" data-week="1" data-task="1">
+                        <span>Повторить перевод из 8-ой и 16-ой систем</span>
+                    </label>
+                    <label class="checklist-item">
+                        <input type="checkbox" data-week="1" data-task="2">
+                        <span>Арифметические операции в разных системах</span>
+                    </label>
+                    <label class="checklist-item">
+                        <input type="checkbox" data-week="1" data-task="3">
+                        <span>Решить 5 заданий №1 из ЕГЭ</span>
+                    </label>
+                    <label class="checklist-item">
+                        <input type="checkbox" data-week="1" data-task="4">
+                        <span>Повторить кодирование текста (ASCII, Unicode)</span>
+                    </label>
+                </div>
+            </div>
+
+            <!-- НЕДЕЛЯ 2: Логика -->
+            <div class="week-section">
+                <div class="week-header">
+                    <div>
+                        <h2 class="week-title">📅 Неделя 2: Логика и таблицы истинности</h2>
+                        <a href="tasks.html#task2" class="week-link">→ Перейти к заданиям по теме</a>
+                    </div>
+                    <div class="week-progress" id="week2Progress">0%</div>
+                </div>
+                <div class="checklist" id="week2">
+                    <label class="checklist-item">
+                        <input type="checkbox" data-week="2" data-task="0">
+                        <span>Выучить базовые логические операции (И, ИЛИ, НЕ)</span>
+                    </label>
+                    <label class="checklist-item">
+                        <input type="checkbox" data-week="2" data-task="1">
+                        <span>Импликация и эквивалентность</span>
+                    </label>
+                    <label class="checklist-item">
+                        <input type="checkbox" data-week="2" data-task="2">
+                        <span>Построение таблиц истинности для 2-3 переменных</span>
+                    </label>
+                    <label class="checklist-item">
+                        <input type="checkbox" data-week="2" data-task="3">
+                        <span>Решить 5 заданий №2 из ЕГЭ</span>
+                    </label>
+                    <label class="checklist-item">
+                        <input type="checkbox" data-week="2" data-task="4">
+                        <span>Разобрать сложные логические выражения</span>
+                    </label>
+                </div>
+            </div>
+
+            <!-- НЕДЕЛЯ 3: Программирование -->
+            <div class="week-section">
+                <div class="week-header">
+                    <div>
+                        <h2 class="week-title">📅 Неделя 3: Программирование (Python)</h2>
+                        <a href="tasks.html#task3" class="week-link">→ Перейти к заданиям по теме</a>
+                    </div>
+                    <div class="week-progress" id="week3Progress">0%</div>
+                </div>
+                <div class="checklist" id="week3">
+                    <label class="checklist-item">
+                        <input type="checkbox" data-week="3" data-task="0">
+                        <span>Повторить типы данных и переменные в Python</span>
+                    </label>
+                    <label class="checklist-item">
+                        <input type="checkbox" data-week="3" data-task="1">
+                        <span>Условный оператор if-elif-else</span>
+                    </label>
+                    <label class="checklist-item">
+                        <input type="checkbox" data-week="3" data-task="2">
+                        <span>Циклы for и while</span>
+                    </label>
+                    <label class="checklist-item">
+                        <input type="checkbox" data-week="3" data-task="3">
+                        <span>Работа со списками (list)</span>
+                    </label>
+                    <label class="checklist-item">
+                        <input type="checkbox" data-week="3" data-task="4">
+                        <span>Решить 3 задания №8 и №16 из ЕГЭ</span>
+                    </label>
+                </div>
+            </div>
+
+            <!-- НЕДЕЛЯ 4: Алгоритмы -->
+            <div class="week-section">
+                <div class="week-header">
+                    <div>
+                        <h2 class="week-title">📅 Неделя 4: Алгоритмы и подготовка</h2>
+                        <a href="tasks.html#task4" class="week-link">→ Перейти к заданиям по теме</a>
+                    </div>
+                    <div class="week-progress" id="week4Progress">0%</div>
+                </div>
+                <div class="checklist" id="week4">
+                    <label class="checklist-item">
+                        <input type="checkbox" data-week="4" data-task="0">
+                        <span>Алгоритмы поиска (линейный, бинарный)</span>
+                    </label>
+                    <label class="checklist-item">
+                        <input type="checkbox" data-week="4" data-task="1">
+                        <span>Алгоритмы сортировки (пузырьком, выбором)</span>
+                    </label>
+                    <label class="checklist-item">
+                        <input type="checkbox" data-week="4" data-task="2">
+                        <span>Решить задание №23 (динамическое программирование)</span>
+                    </label>
+                    <label class="checklist-item">
+                        <input type="checkbox" data-week="4" data-task="3">
+                        <span>Пройти пробный тест из 20 вопросов</span>
+                    </label>
+                    <label class="checklist-item">
+                        <input type="checkbox" data-week="4" data-task="4">
+                        <span>Разобрать ошибки и повторить сложные темы</span>
+                    </label>
+                </div>
+            </div>
+
+            <!-- Кнопка сброса прогресса -->
+            <div class="reset-progress-container">
+                <button class="reset-progress-btn" onclick="resetAllProgress()">🔄 Сбросить весь прогресс</button>
+            </div>
+        </div>
+    </main>
+
+    <!-- ПОДВАЛ -->
+    <footer class="footer">
+        <div class="container">
+            <p>© 2026 Подготовка к ЕГЭ по информатике | Проект ученика 10 класса</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+    
+    <!-- Логика чек-листов -->
+    <script>
+        // Загрузка сохранённого прогресса при загрузке страницы
+        document.addEventListener('DOMContentLoaded', function() {
+            loadChecklistProgress();
+            updateAllProgress();
+            
+            // Добавляем обработчики на все чекбоксы
+            const checkboxes = document.querySelectorAll('.checklist-item input[type="checkbox"]');
+            checkboxes.forEach(checkbox => {
+                checkbox.addEventListener('change', function() {
+                    saveChecklistProgress();
+                    updateAllProgress();
+                });
+            });
+        });
+        
+        // Сохранение прогресса в localStorage
+        function saveChecklistProgress() {
+            const checkboxes = document.querySelectorAll('.checklist-item input[type="checkbox"]');
+            const progress = {};
+            
+            checkboxes.forEach(checkbox => {
+                const week = checkbox.getAttribute('data-week');
+                const task = checkbox.getAttribute('data-task');
+                const key = `week${week}_task${task}`;
+                progress[key] = checkbox.checked;
+            });
+            
+            localStorage.setItem('ege_checklist_progress', JSON.stringify(progress));
+        }
+        
+        // Загрузка прогресса из localStorage
+        function loadChecklistProgress() {
+            const saved = localStorage.getItem('ege_checklist_progress');
+            if (!saved) return;
+            
+            const progress = JSON.parse(saved);
+            const checkboxes = document.querySelectorAll('.checklist-item input[type="checkbox"]');
+            
+            checkboxes.forEach(checkbox => {
+                const week = checkbox.getAttribute('data-week');
+                const task = checkbox.getAttribute('data-task');
+                const key = `week${week}_task${task}`;
+                if (progress[key] === true) {
+                    checkbox.checked = true;
+                }
+            });
+        }
+        
+        // Обновление процентов выполнения для каждой недели
+        function updateAllProgress() {
+            for (let week = 1; week <= 4; week++) {
+                updateWeekProgress(week);
+            }
+        }
+        
+        function updateWeekProgress(week) {
+            const weekContainer = document.getElementById(`week${week}`);
+            if (!weekContainer) return;
+            
+            const checkboxes = weekContainer.querySelectorAll('input[type="checkbox"]');
+            const total = checkboxes.length;
+            let checked = 0;
+            
+            checkboxes.forEach(cb => {
+                if (cb.checked) checked++;
+            });
+            
+            const percent = total === 0 ? 0 : Math.round((checked / total) * 100);
+            const progressElement = document.getElementById(`week${week}Progress`);
+            if (progressElement) {
+                progressElement.textContent = `${percent}%`;
+                
+                if (percent === 100) {
+                    progressElement.style.background = "#4CAF50";
+                    progressElement.style.color = "white";
+                } else if (percent >= 50) {
+                    progressElement.style.background = "#FF9800";
+                    progressElement.style.color = "white";
+                } else {
+                    progressElement.style.background = "#E8EDF5";
+                    progressElement.style.color = "#1E2A5E";
+                }
+            }
+        }
+        
+        // Сброс всего прогресса
+        function resetAllProgress() {
+            if (confirm('Вы уверены, что хотите сбросить весь прогресс чек-листов?')) {
+                const checkboxes = document.querySelectorAll('.checklist-item input[type="checkbox"]');
+                checkboxes.forEach(checkbox => {
+                    checkbox.checked = false;
+                });
+                saveChecklistProgress();
+                updateAllProgress();
+            }
+        }
+    </script>
+</body>
+</html>

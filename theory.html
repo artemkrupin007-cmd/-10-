@@ -1,0 +1,297 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Теория | ЕГЭ Информатика</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header class="header">
+        <div class="container">
+            <div class="header-content">
+                <div class="logo">
+                    <span class="logo-icon">💻</span>
+                    <span class="logo-text">ЕГЭ Информатика</span>
+                </div>
+                
+                <nav class="nav">
+    <a href="index.html" class="nav-link">Главная</a>
+    <a href="tasks.html" class="nav-link">Задания</a>
+    <a href="theory.html" class="nav-link">Теория</a>   <!-- ЭТО ДОБАВИТЬ -->
+    <a href="tests.html" class="nav-link">Тесты</a>
+    <a href="tips.html" class="nav-link">Чек-листы</a>
+</nav>
+                
+                <button class="burger" id="burgerBtn">
+                    <span></span><span></span><span></span>
+                </button>
+            </div>
+            
+           <div class="mobile-menu" id="mobileMenu">
+    <a href="index.html" class="mobile-link">Главная</a>
+    <a href="tasks.html" class="mobile-link">Задания</a>
+    <a href="theory.html" class="mobile-link">Теория</a>   <!-- ЭТО ДОБАВИТЬ -->
+    <a href="tests.html" class="mobile-link">Тесты</a>
+    <a href="tips.html" class="mobile-link">Чек-листы</a>
+</div>
+        </div>
+    </header>
+
+    <main class="main">
+        <div class="container">
+            <section class="hero">
+                <h1>📚 Теоретические материалы</h1>
+                <p>Краткие конспекты по основным темам ЕГЭ по информатике</p>
+            </section>
+
+            <!-- СЕТКА ТЕМ -->
+            <div class="theory-grid">
+                
+                <!-- Карточка темы 1 -->
+                <div class="theory-card">
+                    <div class="theory-icon">🔢</div>
+                    <h3 class="theory-title">Системы счисления</h3>
+                    <p class="theory-desc">Двоичная, восьмеричная, шестнадцатеричная системы. Перевод чисел, арифметические операции.</p>
+                    <button class="theory-btn" onclick="openTheory('topic1')">Читать →</button>
+                </div>
+
+                <!-- Карточка темы 2 -->
+                <div class="theory-card">
+                    <div class="theory-icon">🧠</div>
+                    <h3 class="theory-title">Логика</h3>
+                    <p class="theory-desc">Логические операции (И, ИЛИ, НЕ, импликация). Таблицы истинности, законы алгебры логики.</p>
+                    <button class="theory-btn" onclick="openTheory('topic2')">Читать →</button>
+                </div>
+
+                <!-- Карточка темы 3 -->
+                <div class="theory-card">
+                    <div class="theory-icon">🐍</div>
+                    <h3 class="theory-title">Программирование (Python)</h3>
+                    <p class="theory-desc">Типы данных, условные операторы, циклы, списки, функции.</p>
+                    <button class="theory-btn" onclick="openTheory('topic3')">Читать →</button>
+                </div>
+
+                <!-- Карточка темы 4 -->
+                <div class="theory-card">
+                    <div class="theory-icon">📊</div>
+                    <h3 class="theory-title">Кодирование информации</h3>
+                    <p class="theory-desc">Кодирование текста, звука, изображений. Единицы измерения информации.</p>
+                    <button class="theory-btn" onclick="openTheory('topic4')">Читать →</button>
+                </div>
+
+                <!-- Карточка темы 5 -->
+                <div class="theory-card">
+                    <div class="theory-icon">🔄</div>
+                    <h3 class="theory-title">Алгоритмы</h3>
+                    <p class="theory-desc">Линейные, разветвляющиеся, циклические алгоритмы. Поиск и сортировка.</p>
+                    <button class="theory-btn" onclick="openTheory('topic5')">Читать →</button>
+                </div>
+
+                <!-- Карточка темы 6 -->
+                <div class="theory-card">
+                    <div class="theory-icon">💾</div>
+                    <h3 class="theory-title">Компьютерные сети</h3>
+                    <p class="theory-desc">IP-адреса, маски подсети, протоколы, модель OSI.</p>
+                    <button class="theory-btn" onclick="openTheory('topic6')">Читать →</button>
+                </div>
+            </div>
+
+            <!-- МОДАЛЬНОЕ ОКНО ДЛЯ ТЕОРИИ -->
+            <div id="theoryModal" class="modal">
+                <div class="modal-content">
+                    <span class="modal-close" onclick="closeTheory()">&times;</span>
+                    <div id="modalBody" class="modal-body">
+                        <!-- Содержимое теории будет подгружаться сюда -->
+                    </div>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <footer class="footer">
+        <div class="container">
+            <p>© 2026 Подготовка к ЕГЭ по информатике | Проект ученика 10 класса</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+    <script>
+        function openTheory(topic) {
+            const modal = document.getElementById('theoryModal');
+            const modalBody = document.getElementById('modalBody');
+            
+            const theoryContent = {
+                topic1: `
+                    <h2>🔢 Системы счисления</h2>
+                    <h3>Основные понятия</h3>
+                    <p>Система счисления — это способ записи чисел с помощью цифр. Есть позиционные (двоичная, десятичная) и непозиционные (римская) системы.</p>
+                    
+                    <h3>Перевод из двоичной в десятичную</h3>
+                    <p>Каждая цифра умножается на 2 в степени её позиции (начиная с 0 справа).</p>
+                    <p><strong>Пример:</strong> 1011₂ = 1×2³ + 0×2² + 1×2¹ + 1×2⁰ = 8 + 0 + 2 + 1 = 11₁₀</p>
+                    
+                    <h3>Перевод из десятичной в двоичную</h3>
+                    <p>Делим число на 2, записывая остатки снизу вверх.</p>
+                    <p><strong>Пример:</strong> 13₁₀ → 13÷2=6 (ост.1), 6÷2=3 (0), 3÷2=1 (1), 1÷2=0 (1) → 1101₂</p>
+                    
+                    <h3>Восьмеричная и шестнадцатеричная системы</h3>
+                    <p>8-ная: цифры 0-7, 16-ная: 0-9 и A(10), B(11), C(12), D(13), E(14), F(15).</p>
+                    <p><strong>Пример:</strong> A5₁₆ = 10×16¹ + 5×16⁰ = 160 + 5 = 165₁₀</p>
+                    
+                    <h3>Единицы измерения информации</h3>
+                    <ul>
+                        <li>1 байт = 8 бит</li>
+                        <li>1 Кб = 1024 байта</li>
+                        <li>1 Мб = 1024 Кб</li>
+                        <li>1 Гб = 1024 Мб</li>
+                    </ul>
+                `,
+                topic2: `
+                    <h2>🧠 Логика</h2>
+                    <h3>Логические операции</h3>
+                    <ul>
+                        <li><strong>Конъюнкция (И, ∧, &)</strong> — истинна только когда оба операнда истинны.</li>
+                        <li><strong>Дизъюнкция (ИЛИ, ∨, |)</strong> — истинна, если хотя бы один операнд истинен.</li>
+                        <li><strong>Отрицание (НЕ, ¬, !)</strong> — меняет значение на противоположное.</li>
+                        <li><strong>Импликация (→)</strong> — A→B ложно только когда A=1, B=0.</li>
+                        <li><strong>Эквивалентность (≡)</strong> — истинна когда A=B.</li>
+                    </ul>
+                    
+                    <h3>Таблицы истинности</h3>
+                    <p>Для 2 переменных (A,B) — 4 строки, для 3 — 8 строк.</p>
+                    <pre>
+A | B | A∧B | A∨B | A→B
+0 | 0 |  0  |  0  |  1
+0 | 1 |  0  |  1  |  1
+1 | 0 |  0  |  1  |  0
+1 | 1 |  1  |  1  |  1</pre>
+                    
+                    <h3>Законы алгебры логики</h3>
+                    <ul>
+                        <li>A ∧ 0 = 0, A ∧ 1 = A</li>
+                        <li>A ∨ 0 = A, A ∨ 1 = 1</li>
+                        <li>¬(A ∧ B) = ¬A ∨ ¬B (закон де Моргана)</li>
+                        <li>¬(A ∨ B) = ¬A ∧ ¬B (закон де Моргана)</li>
+                    </ul>
+                `,
+                topic3: `
+                    <h2>🐍 Программирование (Python)</h2>
+                    <h3>Типы данных</h3>
+                    <ul>
+                        <li><strong>int</strong> — целые числа (1, 100, -5)</li>
+                        <li><strong>float</strong> — вещественные (3.14, 2.5)</li>
+                        <li><strong>str</strong> — строки ("Привет")</li>
+                        <li><strong>bool</strong> — True/False</li>
+                    </ul>
+                    
+                    <h3>Условный оператор</h3>
+                    <pre>
+if условие:
+    # действие
+elif другое_условие:
+    # действие
+else:
+    # действие</pre>
+                    
+                    <h3>Циклы</h3>
+                    <pre>
+# Цикл for
+for i in range(10):
+    print(i)  # 0,1,2,...,9
+
+# Цикл while
+x = 0
+while x < 5:
+    print(x)
+    x += 1</pre>
+                    
+                    <h3>Списки</h3>
+                    <pre>
+a = [1, 2, 3]
+a.append(4)      # добавить элемент
+len(a)           # длина списка
+for x in a:      # перебор
+    print(x)</pre>
+                `,
+                topic4: `
+                    <h2>📊 Кодирование информации</h2>
+                    <h3>Кодирование текста</h3>
+                    <p>Каждому символу соответствует числовой код. ASCII (1 байт на символ) — 256 символов. Unicode (до 4 байт) — все языки мира.</p>
+                    
+                    <h3>Кодирование изображений</h3>
+                    <p><strong>Растровая графика:</strong> изображение разбивается на пиксели, каждый кодируется цветом.</p>
+                    <p>Глубина цвета — количество бит на пиксель: 2⁸=256 цветов (8 бит), 2¹⁶=65536 цветов (16 бит), 2²⁴≈16 млн цветов (24 бита).</p>
+                    <p><strong>Размер файла = ширина × высота × глубина цвета (бит) / 8 (байт)</strong></p>
+                    
+                    <h3>Кодирование звука</h3>
+                    <p>Аналоговый сигнал преобразуется в цифровой (дискретизация).</p>
+                    <p><strong>Размер файла = частота дискретизации × время × разрядность × количество каналов / 8 (байт)</strong></p>
+                    
+                    <h3>Единицы измерения</h3>
+                    <p>1 байт = 8 бит, 1 Кб = 1024 байта, 1 Мб = 1024 Кб, 1 Гб = 1024 Мб</p>
+                `,
+                topic5: `
+                    <h2>🔄 Алгоритмы</h2>
+                    <h3>Виды алгоритмов</h3>
+                    <ul>
+                        <li><strong>Линейный:</strong> действия выполняются последовательно.</li>
+                        <li><strong>Разветвляющийся:</strong> выбор действия по условию.</li>
+                        <li><strong>Циклический:</strong> повторение действий.</li>
+                    </ul>
+                    
+                    <h3>Поиск элементов</h3>
+                    <p><strong>Линейный поиск:</strong> перебираем все элементы — O(n).</p>
+                    <p><strong>Бинарный поиск:</strong> только для отсортированного массива — O(log n).</p>
+                    
+                    <h3>Сортировка</h3>
+                    <p><strong>Пузырьком:</strong> соседние элементы меняются местами, если стоят в неправильном порядке.</p>
+                    <p><strong>Быстрая сортировка:</strong> выбирается опорный элемент, массив делится на меньшие и большие части.</p>
+                    
+                    <h3>Динамическое программирование</h3>
+                    <p>Решение задачи разбивается на подзадачи, результаты запоминаются и используются повторно.</p>
+                `,
+                topic6: `
+                    <h2>💾 Компьютерные сети</h2>
+                    <h3>IP-адресация</h3>
+                    <p>IP-адрес — 32-битное число (IPv4), записывается как 4 числа от 0 до 255 через точку (192.168.1.1).</p>
+                    <p>Маска подсети определяет, какая часть адреса относится к сети, а какая — к устройству.</p>
+                    
+                    <h3>Протоколы</h3>
+                    <ul>
+                        <li><strong>HTTP/HTTPS:</strong> передача веб-страниц</li>
+                        <li><strong>FTP:</strong> передача файлов</li>
+                        <li><strong>SMTP/POP3:</strong> электронная почта</li>
+                        <li><strong>TCP/UDP:</strong> транспортные протоколы</li>
+                    </ul>
+                    
+                    <h3>Модель OSI</h3>
+                    <p>7 уровней: физический, канальный, сетевой, транспортный, сеансовый, представления, прикладной.</p>
+                    
+                    <h3>Адресация в интернете</h3>
+                    <p>DNS — преобразует доменные имена (google.com) в IP-адреса.</p>
+                `
+            };
+            
+            modalBody.innerHTML = theoryContent[topic];
+            modal.style.display = "block";
+            document.body.style.overflow = "hidden";
+        }
+        
+        function closeTheory() {
+            const modal = document.getElementById('theoryModal');
+            modal.style.display = "none";
+            document.body.style.overflow = "auto";
+        }
+        
+        // Закрытие по клику вне модального окна
+        window.onclick = function(event) {
+            const modal = document.getElementById('theoryModal');
+            if (event.target === modal) {
+                closeTheory();
+            }
+        }
+    </script>
+</body>
+</html>

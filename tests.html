@@ -1,0 +1,283 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Тесты | ЕГЭ Информатика</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header class="header">
+        <div class="container">
+            <div class="header-content">
+                <div class="logo">
+                    <span class="logo-icon">💻</span>
+                    <span class="logo-text">ЕГЭ Информатика</span>
+                </div>
+                <nav class="nav">
+                    <a href="index.html" class="nav-link">Главная</a>
+                    <a href="tasks.html" class="nav-link">Задания</a>
+                    <a href="theory.html" class="nav-link">Теория</a>
+                    <a href="tests.html" class="nav-link active">Тесты</a>
+                    <a href="tips.html" class="nav-link">Чек-листы</a>
+                </nav>
+                <button class="burger" id="burgerBtn">
+                    <span></span><span></span><span></span>
+                </button>
+            </div>
+            <div class="mobile-menu" id="mobileMenu">
+                <a href="index.html" class="mobile-link">Главная</a>
+                <a href="tasks.html" class="mobile-link">Задания</a>
+                <a href="theory.html" class="mobile-link">Теория</a>
+                <a href="tests.html" class="mobile-link active">Тесты</a>
+                <a href="tips.html" class="mobile-link">Чек-листы</a>
+            </div>
+        </div>
+    </header>
+
+    <main class="main">
+        <div class="container">
+            <section class="hero">
+                <h1>📝 Тест: Часть 1 ЕГЭ по информатике</h1>
+                <p>12 заданий из реального ЕГЭ. Введите ответы и нажмите «Проверить результаты».</p>
+            </section>
+
+            <form id="testForm" class="test-form">
+                <!-- Вопрос 1: Системы счисления -->
+                <div class="question-card">
+                    <div class="question-number">Вопрос 1 / 12</div>
+                    <div class="question-text">Сколько единиц в двоичной записи числа 4<sup>2025</sup> + 2<sup>2024</sup> − 16?</div>
+                    <div class="options">
+                        <label><input type="radio" name="q1" value="2022"> 2022</label>
+                        <label><input type="radio" name="q1" value="2023"> 2023</label>
+                        <label><input type="radio" name="q1" value="2024"> 2024</label>
+                        <label><input type="radio" name="q1" value="2025"> 2025</label>
+                    </div>
+                </div>
+
+                <!-- Вопрос 2: Логика (таблица истинности) -->
+                <div class="question-card">
+                    <div class="question-number">Вопрос 2 / 12</div>
+                    <div class="question-text">Логическая функция F задаётся выражением (x ∧ ¬y) ∨ (y ≡ z) ∨ ¬w. Сколько строк в таблице истинности функции F, в которых значение равно 0?</div>
+                    <div class="options">
+                        <label><input type="radio" name="q2" value="4"> 4</label>
+                        <label><input type="radio" name="q2" value="5"> 5</label>
+                        <label><input type="radio" name="q2" value="8"> 8</label>
+                        <label><input type="radio" name="q2" value="10"> 10</label>
+                    </div>
+                </div>
+
+                <!-- Вопрос 3: Базы данных (файловая система) -->
+                <div class="question-card">
+                    <div class="question-number">Вопрос 3 / 12</div>
+                    <div class="question-text">В файловой системе дерево каталогов имеет глубину 5. Сколько максимально файлов может быть в корневом каталоге, если имена файлов и папок могут содержать до 255 символов, а общее количество файлов не превышает 65536?</div>
+                    <div class="options">
+                        <label><input type="radio" name="q3" value="256"> 256</label>
+                        <label><input type="radio" name="q3" value="1024"> 1024</label>
+                        <label><input type="radio" name="q3" value="65536"> 65536</label>
+                        <label><input type="radio" name="q3" value="не ограничено"> не ограничено</label>
+                    </div>
+                </div>
+
+                <!-- Вопрос 4: Кодирование звука -->
+                <div class="question-card">
+                    <div class="question-number">Вопрос 4 / 12</div>
+                    <div class="question-text">Производится одноканальная (моно) звукозапись с частотой дискретизации 44,1 кГц и глубиной кодирования 16 бит. Запись длится 1 минуту. Сколько Мбайт потребуется для хранения? (Ответ округлите до целых)</div>
+                    <div class="options">
+                        <label><input type="radio" name="q4" value="5"> 5 Мбайт</label>
+                        <label><input type="radio" name="q4" value="6"> 6 Мбайт</label>
+                        <label><input type="radio" name="q4" value="7"> 7 Мбайт</label>
+                        <label><input type="radio" name="q4" value="8"> 8 Мбайт</label>
+                    </div>
+                </div>
+
+                <!-- Вопрос 5: Передача данных -->
+                <div class="question-card">
+                    <div class="question-number">Вопрос 5 / 12</div>
+                    <div class="question-text">Файл размером 120 Кбайт передаётся через некоторое соединение со скоростью 3072 бит/с. Определите размер файла (в Кбайт), который можно передать за то же время через соединение со скоростью 768 бит/с.</div>
+                    <div class="options">
+                        <label><input type="radio" name="q5" value="15"> 15 Кбайт</label>
+                        <label><input type="radio" name="q5" value="30"> 30 Кбайт</label>
+                        <label><input type="radio" name="q5" value="60"> 60 Кбайт</label>
+                        <label><input type="radio" name="q5" value="480"> 480 Кбайт</label>
+                    </div>
+                </div>
+
+                <!-- Вопрос 6: Автомат (обработка чисел) -->
+                <div class="question-card">
+                    <div class="question-number">Вопрос 6 / 12</div>
+                    <div class="question-text">Автомат получает на вход трёхзначное число. По этому числу строится новое число по следующим правилам: 1) перемножаются первая и вторая цифры; 2) перемножаются вторая и третья цифры. Результаты записываются в порядке невозрастания. Какое число было введено, если результат работы автомата — 12 и 4?</div>
+                    <div class="options">
+                        <label><input type="radio" name="q6" value="126"> 126</label>
+                        <label><input type="radio" name="q6" value="132"> 132</label>
+                        <label><input type="radio" name="q6" value="234"> 234</label>
+                        <label><input type="radio" name="q6" value="243"> 243</label>
+                    </div>
+                </div>
+
+                <!-- Вопрос 7: Кодирование изображений -->
+                <div class="question-card">
+                    <div class="question-number">Вопрос 7 / 12</div>
+                    <div class="question-text">Рисунок размером 1024×768 пикселей занимает в памяти 768 Кбайт (без сжатия). Найдите максимально возможное количество цветов в палитре изображения.</div>
+                    <div class="options">
+                        <label><input type="radio" name="q7" value="16"> 16</label>
+                        <label><input type="radio" name="q7" value="64"> 64</label>
+                        <label><input type="radio" name="q7" value="256"> 256</label>
+                        <label><input type="radio" name="q7" value="1024"> 1024</label>
+                    </div>
+                </div>
+
+                <!-- Вопрос 8: Рекурсия -->
+                <div class="question-card">
+                    <div class="question-number">Вопрос 8 / 12</div>
+                    <div class="question-text">Ниже записана рекурсивная функция F на Python:<br>
+                    <code style="display:inline-block; background:#E8EDF5; padding:8px; border-radius:8px; margin-top:8px;">def F(n):<br>    if n <= 2: return 1<br>    return F(n-1) + F(n-2)</code><br>
+                    Чему равно значение F(6)?</div>
+                    <div class="options">
+                        <label><input type="radio" name="q8" value="5"> 5</label>
+                        <label><input type="radio" name="q8" value="8"> 8</label>
+                        <label><input type="radio" name="q8" value="13"> 13</label>
+                        <label><input type="radio" name="q8" value="21"> 21</label>
+                    </div>
+                </div>
+
+                <!-- Вопрос 9: IP-адресация -->
+                <div class="question-card">
+                    <div class="question-number">Вопрос 9 / 12</div>
+                    <div class="question-text">В терминологии сетей TCP/IP маской сети называется 32-разрядное число, определяющее, какая часть IP-адреса относится к адресу сети. Для узла с IP-адресом 192.168.1.45 маска равна 255.255.255.192. Чему равен адрес сети?</div>
+                    <div class="options">
+                        <label><input type="radio" name="q9" value="192.168.1.0"> 192.168.1.0</label>
+                        <label><input type="radio" name="q9" value="192.168.1.32"> 192.168.1.32</label>
+                        <label><input type="radio" name="q9" value="192.168.1.64"> 192.168.1.64</label>
+                        <label><input type="radio" name="q9" value="192.168.1.128"> 192.168.1.128</label>
+                    </div>
+                </div>
+
+                <!-- Вопрос 10: Поиск пути в графе -->
+                <div class="question-card">
+                    <div class="question-number">Вопрос 10 / 12</div>
+                    <div class="question-text">На рисунке — схема дорог, связывающих города A, B, C, D, E, F, G, H. По каждой дороге можно двигаться только в одном направлении, указанном стрелкой. Сколько существует различных путей из города A в город H?</div>
+                    <div class="options">
+                        <label><input type="radio" name="q10" value="4"> 4</label>
+                        <label><input type="radio" name="q10" value="6"> 6</label>
+                        <label><input type="radio" name="q10" value="8"> 8</label>
+                        <label><input type="radio" name="q10" value="10"> 10</label>
+                    </div>
+                    <div style="margin-top:12px; font-size:0.8rem; color:#6A7A9A;">Схема: A→B, A→C, B→D, C→D, B→E, C→F, D→G, E→G, F→G, G→H</div>
+                </div>
+
+                <!-- Вопрос 11: Динамическое программирование -->
+                <div class="question-card">
+                    <div class="question-number">Вопрос 11 / 12</div>
+                    <div class="question-text">Исполнитель «Кузнечик» может выполнять команды: «Вперёд 2» (увеличить текущее число на 2) и «Назад 1» (уменьшить на 1). Сколько различных программ, которые из числа 1 получают число 8, если известно, что команда «Назад 1» может встречаться не более двух раз?</div>
+                    <div class="options">
+                        <label><input type="radio" name="q11" value="12"> 12</label>
+                        <label><input type="radio" name="q11" value="14"> 14</label>
+                        <label><input type="radio" name="q11" value="16"> 16</label>
+                        <label><input type="radio" name="q11" value="18"> 18</label>
+                    </div>
+                </div>
+
+                <!-- Вопрос 12: Анализ программы с циклом -->
+                <div class="question-card">
+                    <div class="question-number">Вопрос 12 / 12</div>
+                    <div class="question-text">Ниже записана программа. Определите, сколько натуральных значений k на входе приведут к тому, что программа выведет число 3.<br>
+                    <code style="display:inline-block; background:#E8EDF5; padding:8px; border-radius:8px; margin-top:8px;">k = int(input())<br>count = 0<br>while k > 0:<br>    if k % 8 == 0:<br>        count += 1<br>    k //= 8<br>print(count)</code></div>
+                    <div class="options">
+                        <label><input type="radio" name="q12" value="6"> 6</label>
+                        <label><input type="radio" name="q12" value="7"> 7</label>
+                        <label><input type="radio" name="q12" value="8"> 8</label>
+                        <label><input type="radio" name="q12" value="9"> 9</label>
+                    </div>
+                </div>
+
+                <div class="test-submit">
+                    <button type="button" class="submit-btn" onclick="checkTest()">Проверить результаты</button>
+                </div>
+            </form>
+
+            <div id="testResult" class="test-result" style="display: none;"></div>
+        </div>
+    </main>
+
+    <footer class="footer">
+        <div class="container">
+            <p>© 2026 Подготовка к ЕГЭ по информатике | Проект ученика 10 класса</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+    <script>
+        function checkTest() {
+            const answers = {
+                q1: "2024",
+                q2: "5",
+                q3: "65536",
+                q4: "5",
+                q5: "30",
+                q6: "234",
+                q7: "256",
+                q8: "8",
+                q9: "192.168.1.0",
+                q10: "8",
+                q11: "16",
+                q12: "7"
+            };
+            
+            let correctCount = 0;
+            let totalQuestions = 12;
+            let results = [];
+            
+            for (let i = 1; i <= totalQuestions; i++) {
+                const questionName = `q${i}`;
+                const selected = document.querySelector(`input[name="${questionName}"]:checked`);
+                const isCorrect = selected && selected.value === answers[questionName];
+                
+                if (isCorrect) {
+                    correctCount++;
+                    results.push({ num: i, correct: true });
+                } else {
+                    results.push({ num: i, correct: false });
+                }
+            }
+            
+            const percentage = Math.round((correctCount / totalQuestions) * 100);
+            
+            let grade = "";
+            if (percentage >= 80) grade = "Отлично! 🎉 Вы готовы к ЕГЭ!";
+            else if (percentage >= 60) grade = "Хорошо! 👍 Но стоит ещё потренироваться.";
+            else if (percentage >= 40) grade = "Удовлетворительно. 📚 Нужно повторить материал.";
+            else grade = "Стоит серьёзно заняться подготовкой. 💪 Начните с теории!";
+            
+            const resultDiv = document.getElementById("testResult");
+            resultDiv.style.display = "block";
+            
+            let wrongList = "";
+            const wrongQuestions = results.filter(r => !r.correct);
+            if (wrongQuestions.length > 0) {
+                wrongList = `<p style="margin-top:16px;"><strong>⚠️ Ошибки в вопросах:</strong> ${wrongQuestions.map(r => r.num).join(", ")}</p>`;
+            }
+            
+            resultDiv.innerHTML = `
+                <h3>📊 Результат теста</h3>
+                <div class="result-score">${correctCount} / ${totalQuestions} (${percentage}%)</div>
+                <div class="result-grade">${grade}</div>
+                ${wrongList}
+                <button class="reset-btn" onclick="resetTest()">Пройти заново</button>
+            `;
+            
+            resultDiv.scrollIntoView({ behavior: "smooth", block: "center" });
+        }
+        
+        function resetTest() {
+            const radioButtons = document.querySelectorAll('input[type="radio"]');
+            radioButtons.forEach(radio => {
+                radio.checked = false;
+            });
+            document.getElementById("testResult").style.display = "none";
+            document.querySelector(".test-form").scrollIntoView({ behavior: "smooth", block: "start" });
+        }
+    </script>
+</body>
+</html>
